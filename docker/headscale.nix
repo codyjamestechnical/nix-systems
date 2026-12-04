@@ -63,7 +63,7 @@ in
 
     ### HEADSCALE SERVER ###
     "${cfg.service_name}-server" = {
-      image = "ghcr.io/juanfont/headscale:v0.29.7";
+      image = "ghcr.io/juanfont/headscale:v0.29.8";
       labels = {
         "komodo.skip" = "";
         "me.tale.headplane.target" = "headscale";
